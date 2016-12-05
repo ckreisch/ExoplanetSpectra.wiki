@@ -1,5 +1,7 @@
 Welcome to the ExoplanetSpectra wiki!
 
+Written in Python 2.7
+
 Things to keep in mind while coding:
 * Use the try-except construction in python
 * Return values from input routines such as fread, fscanf, fopen should always be checked for errors.
